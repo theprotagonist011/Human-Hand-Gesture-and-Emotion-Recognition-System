@@ -1,0 +1,1 @@
+This project focuses on recognizing human hand gestures and emotions using rule-based logic and behavioral patterns. Built entirely in pure Python, it demonstrates core Human–Computer Interaction concepts without using computer vision, machine learning, or external libraries
